@@ -10,7 +10,7 @@ ufw status
 ```
 
 ## add rule
-### allow port 80 for any
+### allow port 80 for any ip
 ```
 ufw allow 80
 ```
