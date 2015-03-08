@@ -4,7 +4,7 @@
 sudo apt-get install ufw
 ```
 
-## checkout firewall status
+## check firewall status
 ```
 ufw status
 ```
